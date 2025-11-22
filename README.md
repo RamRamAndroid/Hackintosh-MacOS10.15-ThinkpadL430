@@ -20,7 +20,7 @@ how to install:-
 16. Go Down To CSM Support And Press Enter
 17. Set CSM Support To No
 18. Go To Restart Tab And Click On Exit Saving Changes
-19. Confirm By Pressing Enter In Yes
+19. Confirm By Pressing Enter On Yes
 20. Keep Pressing F12
 21. Select The USB Drive
 22. Go Down To HACKINTOSH (external) (dmg) And Press Enter
@@ -31,5 +31,5 @@ how to install:-
 27. After That Install HeliPort
 28. Update To Make Sure U Are On The Latest Update
 29. Make Heliport Start On Login ( Search On Youtube )
-30. Conmect To WIFI
+30. Connect To WIFI
 31. All Done
